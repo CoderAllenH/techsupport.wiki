@@ -8,5 +8,6 @@ Avec cette application vous pourrez :
       - etc.
 ## Display Picture
 ![](https://github.com/CoderAllenH/simage/blob/master/dis1.jpg)
+![](https://github.com/CoderAllenH/simage/blob/master/dis2.jpg)
 ## Contact information
 Email:mk345678799@126.com
