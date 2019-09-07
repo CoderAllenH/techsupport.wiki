@@ -6,4 +6,7 @@ Avec cette application vous pourrez :
       consulter les annexes de la Francebiblebook (cartes, dictionnaires, commentaires, etc.) ;  
       - sauvegarder un verset pour le retrouver plus tard ;ou le partager ;  
       - etc.
+## Display Picture
+
 ## Contact information
+Email:mk345678799@126.com
