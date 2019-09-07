@@ -1,9 +1,9 @@
 # FranceBibleBook
 ## Description
-Avec cette application vous pourrez :
-      - lire la Bible de Jésus-Christ en mode hors-ligne (sansconnexion à Internet) ;
-      - la comparer avec plusieurs autres versions (Martin, Second, Ostervald et Darby) ;
-      consulter les annexes de la Francebiblebook (cartes, dictionnaires, commentaires, etc.) ;
-      - sauvegarder un verset pour le retrouver plus tard ;ou le partager ;
+Avec cette application vous pourrez :  
+      - lire la Bible de Jésus-Christ en mode hors-ligne (sansconnexion à Internet) ;  
+      - la comparer avec plusieurs autres versions (Martin, Second, Ostervald et Darby) ;  
+      consulter les annexes de la Francebiblebook (cartes, dictionnaires, commentaires, etc.) ;  
+      - sauvegarder un verset pour le retrouver plus tard ;ou le partager ;  
       - etc.
 ## Contact information
