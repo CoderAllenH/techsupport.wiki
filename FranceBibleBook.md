@@ -7,6 +7,6 @@ Avec cette application vous pourrez :
       - sauvegarder un verset pour le retrouver plus tard ;ou le partager ;  
       - etc.
 ## Display Picture
-
+![](https://github.com/CoderAllenH/simage/blob/master/dis1.jpg)
 ## Contact information
 Email:mk345678799@126.com
